@@ -17,4 +17,15 @@ O método `update()` deve ser chamado repetidamente dentro do `loop()`
 
 ```text
 Biblioteca LED/
-├
+├─ examples
+│    ├─ exemplo_01_acender_tempoLigado_led
+│    ├─ exemplo_02_piscar_com_frequencia
+│    ├─ exemplo_03_piscar_com_frequencia_e_repeticao
+│    ├─ exemplo_04_acender_Led
+│    └─ exemplo_05_alternar_Led
+├─ src
+│    ├─ LED.cpp
+│    └─ LED.h
+├─ library.json
+├─ LICENSE
+└─ README.md
